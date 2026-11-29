@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  --ps-navy: #0f2a52;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+/* Scrollbar halus */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}
+
+/* FullCalendar penyesuaian tema Project Scheduler */
+.ps-calendar .fc {
+  --fc-border-color: #e2e8f0;
+  --fc-page-bg-color: #ffffff;
+  --fc-today-bg-color: #eff6ff;
+  --fc-neutral-bg-color: #f8fafc;
+  font-size: 0.8rem;
+}
+.ps-calendar .fc .fc-button {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  font-weight: 600;
+  font-size: 0.75rem;
+  text-transform: capitalize;
+  box-shadow: none !important;
+  border-radius: 8px;
+  padding: 0.35rem 0.7rem;
+}
+.ps-calendar .fc .fc-button:hover {
+  background: #f1f5f9;
+  color: #0f2a52;
+}
+.ps-calendar .fc .fc-button-primary:not(:disabled).fc-button-active,
+.ps-calendar .fc .fc-button-primary:not(:disabled):active {
+  background: var(--ps-navy);
+  border-color: var(--ps-navy);
+  color: #ffffff;
+}
+.ps-calendar .fc .fc-toolbar-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+.ps-calendar .fc .fc-col-header-cell-cushion,
+.ps-calendar .fc .fc-daygrid-day-number {
+  color: #475569;
+  font-weight: 600;
+  text-decoration: none;
+}
+.ps-calendar .fc .fc-event {
+  border-radius: 6px;
+  border: none;
+  font-size: 0.7rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ps-calendar .fc .fc-list-event:hover td {
+  background: #f1f5f9;
+}
+@media (max-width: 640px) {
+  .ps-calendar .fc .fc-toolbar {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .ps-calendar .fc .fc-toolbar-title {
+    font-size: 0.9rem;
+  }
+}
